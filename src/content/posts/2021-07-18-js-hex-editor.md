@@ -3,6 +3,11 @@ title: JS HEX Editor
 categories: Projects
 tags: TypeScript React Angular Vue Svelte Storybook
 excerpt: JS HEX Editor - Cross Framework UI Component
+project:
+  name: "JS HEX Editor"
+  description: "Hex editor running in the browser"
+  icon: "/assets/projects/hex-editor.svg"
+  kind: opensource
 ---
 
 JS HEX Editor - Cross Framework UI Component

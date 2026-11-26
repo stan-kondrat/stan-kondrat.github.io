@@ -1,8 +1,13 @@
 ---
 title: "Claude Code Proxy: coding offline on my local GPU"
 categories: Projects
-tags: AI python
+tags: AI python archived
 excerpt: "A single-file, zero-dependency Python proxy to run Claude Code against any local or remote OpenAI API v1 compatible LLM - plus an anti-AGI license clause."
+project:
+  name: "Claude Code Proxy"
+  description: "Run Claude Code on any OpenAI-compatible LLM"
+  icon: "/assets/projects/claude-proxy.svg"
+  kind: opensource
 ---
 
 Finally, I wrote my own **NIH** Claude Code proxy to code offline on my local GPU, and to avoid hitting subscription limits at the worst possible time.

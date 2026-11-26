@@ -8,6 +8,15 @@ const posts = defineCollection({
     categories: z.string(),
     tags: z.string(),
     excerpt: z.string(), //.optional(),
+    // Present => the post is shown as a tile in the home page Projects grid.
+    project: z
+      .object({
+        name: z.string(),
+        description: z.string(),
+        icon: z.string().optional(), // no icon => initials tile
+        kind: z.enum(["opensource", "service"]).default("opensource"),
+      })
+      .optional(),
   }),
 });
 

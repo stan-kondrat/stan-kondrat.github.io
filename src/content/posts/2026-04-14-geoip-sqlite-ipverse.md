@@ -3,6 +3,11 @@ title: "GeoIP SQLite: download once, bundle freely, query offline"
 categories: Projects
 tags: bash
 excerpt: "A pre-built SQLite IP-to-country database, auto-updated from IPverse via GitHub Actions. CC0 licensed - bundle it in your app, ship it anywhere, no attribution required."
+project:
+  name: "GeoIP SQLite"
+  description: "Offline IP geolocation in a single SQLite file"
+  icon: "/assets/projects/geoip.svg"
+  kind: opensource
 ---
 
 Most GeoIP solutions either require an API call, a paid subscription, or come with licensing strings attached. This one doesn't.

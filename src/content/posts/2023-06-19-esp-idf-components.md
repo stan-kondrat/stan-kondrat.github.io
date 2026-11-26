@@ -3,6 +3,11 @@ title: Semver.c ESP IDF Component
 categories: Projects
 tags: esp32 firmware
 excerpt: Packaging libs For EspressIf IDF Components.
+project:
+  name: "Semver.c"
+  description: "Semantic versioning component for ESP-IDF"
+  icon: "/assets/projects/esp-idf.svg"
+  kind: opensource
 ---
 
 Packaging libs For EspressIf IDF Components.
